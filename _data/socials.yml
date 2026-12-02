@@ -1,6 +1,7 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+# The about page displays its own links in profile.more_info; update those links here and in _pages/about.md.
 scholar_userid: tSbe868AAAAJ
 github_username: iN1k1
 linkedin_username: niki-martinel
